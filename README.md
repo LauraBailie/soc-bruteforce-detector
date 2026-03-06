@@ -1,6 +1,6 @@
 # SOC Brute Force Detector
 
-A Python-based tool that simulates a Security Operations Center (SOC) monitoring system by analyzing authentication logs and detecting potential brute force attacks.
+A Python-based tool that simulates a Security Operations Centre (SOC) monitoring system by analysing authentication logs and detecting potential brute force attacks.
 
 ## Features
 
@@ -18,4 +18,5 @@ A Python-based tool that simulates a Security Operations Center (SOC) monitoring
 ## Technologies
 
 Python
+
 Regular Expressions
